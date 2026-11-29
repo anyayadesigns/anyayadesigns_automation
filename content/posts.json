@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261129-sunday-kilig",
+      "createdAt": "2026-11-29T04:04:22.160Z",
+      "status": "draft",
+      "pillarId": "sunday-kilig",
+      "layout": "quote",
+      "kicker": "Sweet Sunday",
+      "headline": "Counting down to your big *day?* Make every detail count.",
+      "accent": "beautifully yours",
+      "caption": "Counting down to your big day? Make every detail count.\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nTag your forever person. 🥰 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #LoveStory #ForeverBegins",
+      "image": "assets/posts/20261129-sunday-kilig.png",
+      "imagePrompt": "Counting down to your big day? Make every detail count.",
+      "links": {}
+    },
+    {
       "id": "20261128-saturday-bts",
       "createdAt": "2026-11-28T05:06:15.404Z",
       "status": "draft",
