@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261201-tuesday-tech",
+      "createdAt": "2026-12-01T12:29:30.032Z",
+      "status": "draft",
+      "pillarId": "tuesday-tech",
+      "layout": "list",
+      "kicker": "Bakit hindi nalang pareho",
+      "headline": "Bakit ka mamimili kung pwedeng *magkasama* ang print at digital?",
+      "accent": "",
+      "caption": "Traditional keepsakes for your titos and titas, plus real-time RSVP updates for your busy friends.\n\nYou don't have to choose between classic elegance and modern convenience when you can seamlessly have both.\n\nTag a bride who needs this! 😅 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #TechTuesday #PinoyWeddings #WeddingPrepPH",
+      "image": "assets/posts/20261201-tuesday-tech.png",
+      "imagePrompt": "An elegant flatlay of a textured paper wedding invitation card featuring a subtle QR code alongside a modern smartphone displaying a matching sleek RSVP web page on a beige linen surface.",
+      "links": {}
+    },
+    {
       "id": "20261129-sunday-kilig",
       "createdAt": "2026-11-29T04:04:22.160Z",
       "status": "draft",
