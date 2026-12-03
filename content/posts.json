@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261204-friday-faq",
+      "createdAt": "2026-12-03T22:25:07.938Z",
+      "status": "draft",
+      "pillarId": "friday-faq",
+      "layout": "quote",
+      "kicker": "FAQ Friday",
+      "headline": "What affects the *cost* of your package",
+      "accent": "made with love",
+      "caption": "Magkano po? Honest pricing talk — what affects the cost of your package\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nMay question ka? Comment below at sasagutin namin! 💬 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #WeddingPlanningPH #FAQ",
+      "image": "assets/posts/20261204-friday-faq.png",
+      "imagePrompt": "Magkano po? Honest pricing talk — what affects the cost of your package",
+      "links": {}
+    },
+    {
       "id": "20261203-thursday-feature",
       "createdAt": "2026-12-02T18:41:51.675Z",
       "status": "draft",
