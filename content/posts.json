@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261205-saturday-bts",
+      "createdAt": "2026-12-05T04:49:42.209Z",
+      "status": "draft",
+      "pillarId": "saturday-bts",
+      "layout": "photo",
+      "kicker": "Sa likod ng bawat sulat",
+      "headline": "Mula sa unang *sketch* hanggang sa kwentong makakarating sa inyong bisita.",
+      "accent": "behind the magic",
+      "caption": "Bawat imbitasyon ay nagsisimula sa kwento ninyo—mula sa malikhaing draft hanggang sa seamless interactive digital experience.\n\nWe make sure every detail, typography, and click reflects your unique style perfectly.\n\nFollow along for more behind-the-scenes! 🛠️ https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #BehindTheScenes #FilipinoWeddings #WeddingPrepPH #CustomInvitations",
+      "image": "assets/posts/20261205-saturday-bts.png",
+      "imagePrompt": "An aesthetic editorial workspace showcasing watercolor sketches of elegant wedding invitations laid out beside a modern laptop displaying a matching digital web RSVP invitation, illuminated by soft natural morning light.",
+      "links": {}
+    },
+    {
       "id": "20261204-friday-faq",
       "createdAt": "2026-12-03T22:25:07.938Z",
       "status": "draft",
