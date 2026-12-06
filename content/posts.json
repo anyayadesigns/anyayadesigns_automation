@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261206-sunday-kilig",
+      "createdAt": "2026-12-06T04:25:13.535Z",
+      "status": "draft",
+      "pillarId": "sunday-kilig",
+      "layout": "quote",
+      "kicker": "Para sa pagmamahalan",
+      "headline": "Every love story is beautiful, pero dapat *unforgettable* ang sa inyo.",
+      "accent": "",
+      "caption": "Bawat love story, may sariling ganda at tamis.\n\nPero ang kwento ninyo? Worth remembering for a lifetime.\n\nMake your first impression timeless with an invite they will treasure forever.\n\nWhen you're ready, we're here. 🤍 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #SweetSunday #PinoyWeddings #WeddingInspoPH #CustomInvitations",
+      "image": "assets/posts/20261206-sunday-kilig.png",
+      "imagePrompt": "A minimalist and elegant aesthetic photo of a modern wedding invitation suite on textured paper surrounded by soft beige dried flowers under warm sunlight.",
+      "links": {}
+    },
+    {
       "id": "20261205-saturday-bts",
       "createdAt": "2026-12-05T04:49:42.209Z",
       "status": "draft",
