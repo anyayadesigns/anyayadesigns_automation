@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261207-monday-inspiration",
+      "createdAt": "2026-12-07T04:46:44.563Z",
+      "status": "draft",
+      "pillarId": "monday-inspiration",
+      "layout": "photo",
+      "kicker": "Kwentong Kulay",
+      "headline": "Bakit nananatiling *walang kupas* ang kumbinasyon ng sage green at gold?",
+      "accent": "timeless elegance",
+      "caption": "May dahilan kung bakit paborito pa rin ng maraming couples ang sage green at gold.\n\nIt brings the perfect blend of organic calm and subtle luxury to your entire wedding aesthetic.\n\nFrom your interactive web invitation to your printed cards, this color story sets an effortlessly high-end mood.\n\nDreaming of this theme? Send us a message and let's design it together. 💌 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #SageGreenWedding #WeddingPalette #PHWeddings #FilipinoWeddings",
+      "image": "assets/posts/20261207-monday-inspiration.png",
+      "imagePrompt": "A flatlay photo of elegant wedding stationery featuring sage green paper with gold foil accents, surrounded by delicate eucalyptus sprigs and a soft ivory ribbon on a textured marble background.",
+      "links": {}
+    },
+    {
       "id": "20261206-sunday-kilig",
       "createdAt": "2026-12-06T04:25:13.535Z",
       "status": "draft",
