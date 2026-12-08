@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261208-tuesday-tech",
+      "createdAt": "2026-12-08T08:45:17.338Z",
+      "status": "draft",
+      "pillarId": "tuesday-tech",
+      "layout": "list",
+      "kicker": "Wala nang habulan",
+      "headline": "Paano *tinatapos* ng custom RSVP website ang nakakapagod na follow-up",
+      "accent": "",
+      "caption": "Paulit-ulit na lang ba ang pagtatanong sa chat kung sino talaga ang dadalo?\n\nSave your energy for the big day and let your custom interactive website handle guest tracking effortlessly.\n\nReady to ditch the spreadsheet? Let's build your RSVP site. 💻 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #BridePH #WeddingPlanningPH #PinoyWeddings #TechTuesday",
+      "image": "assets/posts/20261208-tuesday-tech.png",
+      "imagePrompt": "A modern smartphone displaying an elegant Filipino wedding RSVP web page, placed gracefully beside delicate wedding stationery and soft beige linen.",
+      "links": {}
+    },
+    {
       "id": "20261207-monday-inspiration",
       "createdAt": "2026-12-07T04:46:44.563Z",
       "status": "draft",
