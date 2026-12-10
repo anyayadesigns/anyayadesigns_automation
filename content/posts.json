@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261210-thursday-feature",
+      "createdAt": "2026-12-10T11:40:32.852Z",
+      "status": "draft",
+      "pillarId": "thursday-feature",
+      "layout": "list",
+      "kicker": "Silip sa loob",
+      "headline": "Kumpleto at *elegante*—bawat detalye ng iyong Anyaya package.",
+      "accent": "",
+      "caption": "Hindi lang ito basta papel—ito ang unang silip ng bisita sa kasal mo.\n\nPinagsama namin ang tactile elegance ng print at instant convenience ng interactive web RSVP.\n\nBawat package, gawa nang may pagmamahal para sa special day niyo.\n\nSlots are limited per month to keep quality high. Reserve yours! ⏳ https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #WeddingStationeryPH #FilipinoWedding #InvitationSuite",
+      "image": "assets/posts/20261210-thursday-feature.png",
+      "imagePrompt": "A flat lay photograph of an elegant wedding invitation suite with gold foil accents, textured cardstock, custom envelope with wax seal, and a smartphone displaying a matching interactive RSVP website on a soft linen background.",
+      "links": {}
+    },
+    {
       "id": "20261209-wednesday-design",
       "createdAt": "2026-12-09T08:06:11.601Z",
       "status": "draft",
