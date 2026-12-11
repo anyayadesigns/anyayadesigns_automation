@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261211-friday-faq",
+      "createdAt": "2026-12-11T12:25:56.353Z",
+      "status": "draft",
+      "pillarId": "friday-faq",
+      "layout": "question",
+      "kicker": "USAPANG TIMELINE",
+      "headline": "Gaano ba ka-quick bago maging *ready* ang dream invitation niyo?",
+      "accent": "",
+      "caption": "Usually, 2 to 3 weeks lang ready na ang custom web invitation at printable files niyo.\n\nBasta kumpleto agad ang details, kayang-kaya natin tapusin nang walang hassle.\n\nGot more questions? Our inbox is always open. 💌 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #FAQFriday #WeddingPlanningPH #FilipinoWeddings",
+      "image": "assets/posts/20261211-friday-faq.png",
+      "imagePrompt": "A minimalist editorial flat lay of elegant cream-colored wedding invitation stationery next to a modern smartphone showing a glowing interactive web invitation on a textured aesthetic surface.",
+      "links": {}
+    },
+    {
       "id": "20261210-thursday-feature",
       "createdAt": "2026-12-10T11:40:32.852Z",
       "status": "draft",
