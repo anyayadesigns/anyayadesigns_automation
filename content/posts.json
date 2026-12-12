@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261212-saturday-bts",
+      "createdAt": "2026-12-12T12:34:29.173Z",
+      "status": "draft",
+      "pillarId": "saturday-bts",
+      "layout": "photo",
+      "kicker": "Bawat balot may kwento",
+      "headline": "Balot ng pagmamahal at *kilig* bago ipadala sa inyong pintuan.",
+      "accent": "Packed with care",
+      "caption": "Sabado na naman, at busy ang buong team sa pag-balot ng inyong mga pangarap.\n\nHindi lang ito basta papel—bawat piraso, binabalot nang may buong pagmamahal para sa inyong special day.\n\nEvery order is personal to us. Salamat sa pagtitiwala! 💚 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #BehindTheScenes #WeddingPrepPH #PinoyWeddings #CustomInvitations",
+      "image": "assets/posts/20261212-saturday-bts.png",
+      "imagePrompt": "A cozy, aesthetically pleasing overhead photo of hands carefully wrapping elegant wedding invitation suites with satin ribbon, wax seals, and botanical accents.",
+      "links": {}
+    },
+    {
       "id": "20261211-friday-faq",
       "createdAt": "2026-12-11T12:25:56.353Z",
       "status": "draft",
