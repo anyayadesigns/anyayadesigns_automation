@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261213-sunday-kilig",
+      "createdAt": "2026-12-13T10:24:20.435Z",
+      "status": "draft",
+      "pillarId": "sunday-kilig",
+      "layout": "quote",
+      "kicker": "Mula sa aming puso",
+      "headline": "Salamat sa pagpapatuloy sa amin sa inyong *kwento* ng pag-ibig",
+      "accent": "",
+      "caption": "To all our couples this month, thank you for trusting us with your big day.\n\nIsang malaking karangalan ang maging bahagi ng inyong kwento ng pag-iisang dibdib.\n\nWe are so grateful to help bring your dream wedding details to life.\n\nStart your forever beautifully. https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #SweetSunday #FilipinoWeddings #WeddingDetailsPH",
+      "image": "assets/posts/20261213-sunday-kilig.png",
+      "imagePrompt": "A minimalist cozy Sunday morning layout featuring an elegant cream card with gold calligraphy resting on warm linen under soft golden sunlight.",
+      "links": {}
+    },
+    {
       "id": "20261212-saturday-bts",
       "createdAt": "2026-12-12T12:34:29.173Z",
       "status": "draft",
