@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261216-wednesday-design",
+      "createdAt": "2026-12-15T17:12:30.063Z",
+      "status": "draft",
+      "pillarId": "wednesday-design",
+      "layout": "tips",
+      "kicker": "Invitation details checklist",
+      "headline": "Ano ang *kumpletong* detalye na dapat nakalagay sa inyong invitation?",
+      "accent": "",
+      "caption": "Huwag hayaang malito ang inyong mga bisita sa araw ng inyong kasal.\n\nFrom dress code to RSVP deadlines, complete details mean a stress-free planning season for everyone.\n\nMake it even easier with our interactive web invitations complete with Google Maps, dress code guides, and instant RSVP tracking.\n\nYour love story, beautifully told. Order your invitations today. ✨ https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #PHWeddings #WeddingChecklistPH #KasalangPilipino #BridePH #WeddingTipsPH",
+      "image": "assets/posts/20261216-wednesday-design.png",
+      "imagePrompt": "Elegant flatlay of a bespoke wedding invitation suite with modern typography, surrounded by eucalyptus leaves, silk ribbon, and a gold wax seal on a neutral linen background.",
+      "links": {}
+    },
+    {
       "id": "20261214-monday-inspiration",
       "createdAt": "2026-12-14T11:11:56.328Z",
       "status": "draft",
