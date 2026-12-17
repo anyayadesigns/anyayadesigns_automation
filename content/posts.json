@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261217-thursday-feature",
+      "createdAt": "2026-12-17T03:37:36.268Z",
+      "status": "draft",
+      "pillarId": "thursday-feature",
+      "layout": "list",
+      "kicker": "Feature Thursday",
+      "headline": "How ordering works: from *design* brief to delivery in",
+      "accent": "forever begins",
+      "caption": "How ordering works: from design brief to delivery in days\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nSee full packages here → https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #SmallBusinessPH #SupportLocalPH",
+      "image": "assets/posts/20261217-thursday-feature.png",
+      "imagePrompt": "How ordering works: from design brief to delivery in days",
+      "links": {}
+    },
+    {
       "id": "20261216-wednesday-design",
       "createdAt": "2026-12-15T17:12:30.063Z",
       "status": "draft",
