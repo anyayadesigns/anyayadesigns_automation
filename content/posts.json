@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261219-saturday-bts",
+      "createdAt": "2026-12-19T02:49:04.377Z",
+      "status": "draft",
+      "pillarId": "saturday-bts",
+      "layout": "photo",
+      "kicker": "Behind the prints",
+      "headline": "Bakit kami nagse-set up ng *test print* bago i-produce ang buong batch ninyo?",
+      "accent": "Craft and care",
+      "caption": "Para sa amin sa Anyaya, hindi sapat na maganda lang ang layout sa screen.\n\nPinapadaan muna namin sa mabusising quality check ang kulay at texture ng papel para siguradong perpekto bago ipamigay.\n\nKnow a couple getting married? Tag them below! 👇 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #WeddingPrepPH #PrintQuality #BehindTheScenes",
+      "image": "assets/posts/20261219-saturday-bts.png",
+      "imagePrompt": "A detailed close-up shot of designer hands holding a luxury foil-stamped wedding invitation test print over a wooden studio desk with color swatches.",
+      "links": {}
+    },
+    {
       "id": "20261218-friday-faq",
       "createdAt": "2026-12-18T02:56:26.601Z",
       "status": "draft",
