@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261220-sunday-kilig",
+      "createdAt": "2026-12-20T02:32:11.562Z",
+      "status": "draft",
+      "pillarId": "sunday-kilig",
+      "layout": "quote",
+      "kicker": "Sweet Sunday",
+      "headline": "Reminder: your invitation is *the* first glimpse of your",
+      "accent": "forever begins",
+      "caption": "Reminder: your invitation is the first glimpse of your forever\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nTag your forever person. 🥰 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #LoveStory #ForeverBegins",
+      "image": "assets/posts/20261220-sunday-kilig.png",
+      "imagePrompt": "Reminder: your invitation is the first glimpse of your forever",
+      "links": {}
+    },
+    {
       "id": "20261219-saturday-bts",
       "createdAt": "2026-12-19T02:49:04.377Z",
       "status": "draft",
