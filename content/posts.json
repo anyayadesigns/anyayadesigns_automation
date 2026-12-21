@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261221-monday-inspiration",
+      "createdAt": "2026-12-21T02:49:52.815Z",
+      "status": "draft",
+      "pillarId": "monday-inspiration",
+      "layout": "photo",
+      "kicker": "Moodboard Monday edition",
+      "headline": "Classic *Filipiniana* details made perfectly fresh for your modern debut invitation.",
+      "accent": "modern heritage",
+      "caption": "Pinagsama ang tradisyon at modern flair para sa inyong 18th birthday celebration.\n\nFrom subtle sampaguita motifs to sleek typography, every detail honors your roots with elegance.\n\nWhich detail is your favorite? Comment below! 👇 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #ModernFilipiniana #DebutPH #DebutInvitations #FilipinianaTheme #MoodboardMonday",
+      "image": "assets/posts/20261221-monday-inspiration.png",
+      "imagePrompt": "An aesthetic flatlay moodboard featuring modern Filipiniana debut invitation cards with woven rattan textures, subtle sampaguita illustrations, warm linen paper, and elegant gold foil typography on a sunlit marble surface.",
+      "links": {}
+    },
+    {
       "id": "20261220-sunday-kilig",
       "createdAt": "2026-12-20T02:32:11.562Z",
       "status": "draft",
