@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261223-wednesday-design",
+      "createdAt": "2026-12-23T03:45:29.447Z",
+      "status": "draft",
+      "pillarId": "wednesday-design",
+      "layout": "tips",
+      "kicker": "Paper talk: ang totoo",
+      "headline": "Ramdam agad ang *luxury* kapag humawak ka ng premium card stock.",
+      "accent": "",
+      "caption": "First impression matters, and your wedding invite sets the tone before the big day even happens.\n\nPremium card stock isn't just paper—it's a tactile memory na itatago ng guests niyo for years.\n\nPair your physical prints with our interactive web invitations for the ultimate guest experience!\n\nShare this with someone planning their wedding! 💍 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #WeddingStationeryPH #PaperTalk #PrintAndDigital",
+      "image": "assets/posts/20261223-wednesday-design.png",
+      "imagePrompt": "A realistic close-up photo of elegant luxury wedding invitation cards printed on thick textured cotton cardstock, styled with subtle gold foil accents, dried florals, and silk ribbon on a neutral linen background.",
+      "links": {}
+    },
+    {
       "id": "20261222-tuesday-tech",
       "createdAt": "2026-12-22T04:30:07.907Z",
       "status": "draft",
