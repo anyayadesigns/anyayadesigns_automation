@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261224-thursday-feature",
+      "createdAt": "2026-12-24T03:48:26.397Z",
+      "status": "draft",
+      "pillarId": "thursday-feature",
+      "layout": "list",
+      "kicker": "Feature Thursday",
+      "headline": "Seat map + meal *choices:* features your caterer will",
+      "accent": "beautifully yours",
+      "caption": "Seat map + meal choices: features your caterer will thank you for\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nCurious about this service? DM us 'ANYAYA' and we'll send the details. 📩 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #SmallBusinessPH #SupportLocalPH",
+      "image": "assets/posts/20261224-thursday-feature.png",
+      "imagePrompt": "Seat map + meal choices: features your caterer will thank you for",
+      "links": {}
+    },
+    {
       "id": "20261223-wednesday-design",
       "createdAt": "2026-12-23T03:45:29.447Z",
       "status": "draft",
