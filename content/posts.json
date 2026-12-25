@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261225-friday-faq",
+      "createdAt": "2026-12-25T03:32:20.941Z",
+      "status": "draft",
+      "pillarId": "friday-faq",
+      "layout": "question",
+      "kicker": "FAQ Friday Sagot Agad",
+      "headline": "Paano kung *hindi techy* ang bisita sa kasal niyo?",
+      "accent": "",
+      "caption": "Isang tap lang sa Messenger o SMS, open na agad ang personalized web invitation.\n\nWalang kailangang i-download na app kaya kahit sina Lola at Tito, kayang-kaya mag-RSVP.\n\nDesigned to be effortlessly simple and readable for every generation.\n\nMay question ka? Comment below at sasagutin namin! 💬 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #OnlineRSVP #FilipinoWeddings #DebutInvitationsPH",
+      "image": "assets/posts/20261225-friday-faq.png",
+      "imagePrompt": "A close-up photograph of an elegant elderly Filipino woman smiling warmly while looking at a stylish mobile web invitation on her phone screen.",
+      "links": {}
+    },
+    {
       "id": "20261224-thursday-feature",
       "createdAt": "2026-12-24T03:48:26.397Z",
       "status": "draft",
