@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261227-sunday-kilig",
+      "createdAt": "2026-12-27T02:58:17.362Z",
+      "status": "draft",
+      "pillarId": "sunday-kilig",
+      "layout": "quote",
+      "kicker": "Sweet Sunday",
+      "headline": "Sunday thought: details *matter* because memories matter",
+      "accent": "beautifully yours",
+      "caption": "Sunday thought: details matter because memories matter\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nWhen you're ready, we're here. 🤍 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #LoveStory #ForeverBegins",
+      "image": "assets/posts/20261227-sunday-kilig.png",
+      "imagePrompt": "Sunday thought: details matter because memories matter",
+      "links": {}
+    },
+    {
       "id": "20261226-saturday-bts",
       "createdAt": "2026-12-26T03:30:14.001Z",
       "status": "draft",
