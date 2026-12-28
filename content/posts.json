@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261228-monday-inspiration",
+      "createdAt": "2026-12-28T03:31:54.261Z",
+      "status": "draft",
+      "pillarId": "monday-inspiration",
+      "layout": "quote",
+      "kicker": "Moodboard Monday",
+      "headline": "Garden wedding mood: *florals,* light, and airy",
+      "accent": "beautifully yours",
+      "caption": "Garden wedding mood: florals, light, and airy invitation ideas\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nDreaming of this theme? Send us a message and let's design it together. 💌 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #WeddingPegs #WeddingInspo",
+      "image": "assets/posts/20261228-monday-inspiration.png",
+      "imagePrompt": "Garden wedding mood: florals, light, and airy invitation ideas",
+      "links": {}
+    },
+    {
       "id": "20261227-sunday-kilig",
       "createdAt": "2026-12-27T02:58:17.362Z",
       "status": "draft",
