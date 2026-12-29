@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261229-tuesday-tech",
+      "createdAt": "2026-12-29T05:02:08.029Z",
+      "status": "draft",
+      "pillarId": "tuesday-tech",
+      "layout": "list",
+      "kicker": "Tech Tuesday",
+      "headline": "From invite to confirmation in *3* taps: how guests use",
+      "accent": "beautifully yours",
+      "caption": "From invite to confirmation in 3 taps: how guests use your RSVP site\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nReady to ditch the spreadsheet? Let's build your RSVP site. 💻 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #RSVPSystem #WeddingTech #ModernBride",
+      "image": "assets/posts/20261229-tuesday-tech.png",
+      "imagePrompt": "From invite to confirmation in 3 taps: how guests use your RSVP site",
+      "links": {}
+    },
+    {
       "id": "20261228-monday-inspiration",
       "createdAt": "2026-12-28T03:31:54.261Z",
       "status": "draft",
