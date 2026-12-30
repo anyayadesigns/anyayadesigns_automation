@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261230-wednesday-design",
+      "createdAt": "2026-12-30T03:51:55.769Z",
+      "status": "draft",
+      "pillarId": "wednesday-design",
+      "layout": "tips",
+      "kicker": "Ang totoo lang",
+      "headline": "Bakit pipili pa kung pwede namang *magkasama* silang dalawa?",
+      "accent": "",
+      "caption": "May magic ang tactile feel ng printed cards para sa VIPs, pero digital invites ang magliligtas sa headcount headache mo.\n\nCombining both gives you timeless elegance without losing track of your guests.\n\nNeed guidance? We'll walk you through every step. 🖋️ https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #HybridInvitations #BridePH #WeddingTipsPH",
+      "image": "assets/posts/20261230-wednesday-design.png",
+      "imagePrompt": "An elegant flat lay of a luxurious textured paper wedding invitation alongside a high-end smartphone displaying a matching modern interactive RSVP website on a marble table with soft lighting and warm cream floral accents.",
+      "links": {}
+    },
+    {
       "id": "20261229-tuesday-tech",
       "createdAt": "2026-12-29T05:02:08.029Z",
       "status": "draft",
