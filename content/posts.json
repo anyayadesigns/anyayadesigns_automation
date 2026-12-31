@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20261231-thursday-feature",
+      "createdAt": "2026-12-31T03:57:58.342Z",
+      "status": "draft",
+      "pillarId": "thursday-feature",
+      "layout": "list",
+      "kicker": "Feature Thursday",
+      "headline": "Custom domain for your *big* day: yournamesayido.com 🥺",
+      "accent": "made with love",
+      "caption": "Custom domain for your big day: yournamesayido.com 🥺\n\nSa Anyaya Designs, kami na ang bahala sa mga detalye — ikaw, mag-focus ka na lang sa kilig. 🤍\n\nSlots are limited per month to keep quality high. Reserve yours! ⏳ https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #SmallBusinessPH #SupportLocalPH",
+      "image": "assets/posts/20261231-thursday-feature.png",
+      "imagePrompt": "Custom domain for your big day: yournamesayido.com 🥺",
+      "links": {}
+    },
+    {
       "id": "20261230-wednesday-design",
       "createdAt": "2026-12-30T03:51:55.769Z",
       "status": "draft",
