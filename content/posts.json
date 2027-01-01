@@ -2,6 +2,21 @@
   "version": 1,
   "posts": [
     {
+      "id": "20270101-friday-faq",
+      "createdAt": "2027-01-01T04:13:58.854Z",
+      "status": "draft",
+      "pillarId": "friday-faq",
+      "layout": "question",
+      "kicker": "Tanong ng marami",
+      "headline": "Kailangan ba talaga ng printed cards kung *may website* na?",
+      "accent": "",
+      "caption": "The honest answer? It depends on your guest list.\n\nPrinted cards are timeless keepsakes for parents and VIP ninangs, while a web invitation makes RSVPs completely effortless for everyone else.\n\nDoing a mix of both gives you the perfect balance of tradition and modern ease.\n\nGot more questions? Our inbox is always open. 💌 https://anyayadesigns.github.io/flow",
+      "hashtags": "#AnyayaDesigns #DigitalInvitations #RSVPWebsite #WeddingInvitationsPH #WeddingPhilippines #FilipinoWeddings #WeddingPrepPH #FAQFriday",
+      "image": "assets/posts/20270101-friday-faq.png",
+      "imagePrompt": "A flat lay photograph of an elegant minimalist wedding invitation card next to a smartphone displaying a matching modern interactive RSVP website on a warm linen background.",
+      "links": {}
+    },
+    {
       "id": "20261231-thursday-feature",
       "createdAt": "2026-12-31T03:57:58.342Z",
       "status": "draft",
